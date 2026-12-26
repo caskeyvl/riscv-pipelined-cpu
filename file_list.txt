@@ -1,0 +1,12 @@
+rtl/instr_strings_pkg.sv
+rtl/enum_defines_pkg.sv
+tb/system_tb.sv
+rtl/cpu.sv
+rtl/unclocked_ro_mem.sv
+rtl/fetch.sv
+rtl/decode.sv
+rtl/execute.sv
+rtl/mem.sv
+rtl/writeback.sv
+rtl/regfile.sv
+rtl/system.sv

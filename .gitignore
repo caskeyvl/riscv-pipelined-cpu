@@ -1,0 +1,7 @@
+*.vcd
+*.out
+*.o
+*.elf
+*.bin
+*.log
+init.mem
