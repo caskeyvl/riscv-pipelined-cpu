@@ -12,7 +12,7 @@ You'll need [Icarus Verilog](https://github.com/steveicarus/iverilog). From the 
 
 ```
 iverilog -g2012 -f file_list.txt -o cpu.out
-cp tests/phase6-test3a.mem init.mem
+cp tests/phase6-test4a.mem init.mem
 vvp cpu.out
 ```
 
